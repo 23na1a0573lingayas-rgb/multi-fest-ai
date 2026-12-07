@@ -1,0 +1,56 @@
+{
+  "sources": [
+    {
+      "name": "SRM University-AP events calendar",
+      "type": "ical",
+      "url": "https://events.srmap.edu.in/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "college": "SRM University-AP",
+      "city": "Amaravati",
+      "verified": true
+    },
+    {
+      "name": "Official fest and TEDx pages",
+      "type": "jsonld_pages",
+      "verified": true,
+      "pages": [
+        {"url": "https://shore.gitam.edu/", "college": "GITAM", "city": "Visakhapatnam"},
+        {"url": "https://vignanmahotsav.in/", "college": "Vignan’s Foundation for Science, Technology & Research", "city": "Vadlamudi"},
+        {"url": "https://www.ted.com/tedx/events/70543", "college": "IIM Visakhapatnam", "city": "Visakhapatnam"},
+        {"url": "https://www.ted.com/tedx/events/70421", "college": "IIIT Sri City", "city": "Sri City"},
+        {"url": "https://www.ted.com/tedx/events/68821", "college": "SRM University-AP", "city": "Amaravati"},
+        {"url": "https://codeforge.adityauniversity.in/", "college": "Aditya University", "city": "Surampalem"}
+      ]
+    },
+    {
+      "name": "KnowAFest feed",
+      "type": "rss_pages",
+      "url": "https://www.knowafest.com/feed.xml",
+      "verified": true,
+      "max_pages": 40
+    },
+    {
+      "name": "News: college fests in Andhra Pradesh",
+      "type": "news_rss",
+      "url": "https://news.google.com/rss/search?q=%28college+OR+university%29+%28fest+OR+hackathon+OR+symposium+OR+tournament%29+%22Andhra+Pradesh%22+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
+      "verified": false,
+      "max_items": 40
+    },
+    {
+      "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
+      "type": "news_rss",
+      "url": "https://news.google.com/rss/search?q=%28Vijayawada+OR+Guntur+OR+Visakhapatnam+OR+Tirupati%29+college+%28national+level+OR+intercollegiate%29+fest+when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
+      "verified": false,
+      "max_items": 40
+    },
+    {
+      "name": "Instagram (official business or creator accounts)",
+      "type": "instagram_business_discovery",
+      "handles": ["vignan_mahotsav", "srmuap"],
+      "handle_colleges": {
+        "vignan_mahotsav": "Vignan’s Foundation for Science, Technology & Research",
+        "srmuap": "SRM University-AP"
+      },
+      "verified": false
+    }
+  ]
+}
