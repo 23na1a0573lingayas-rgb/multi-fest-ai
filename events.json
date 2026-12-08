@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:34:56+00:00",
+ "generated_at": "2026-12-08T19:18:04+00:00",
  "count": 15,
  "sources": [
   {
@@ -14,21 +14,21 @@
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 8.7
+   "secs": 9.2
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "name": "News: college fests in Andhra Pradesh",
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.5
+   "secs": 0.3
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
