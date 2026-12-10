@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:17:21+00:00",
+ "generated_at": "2026-12-10T14:05:27+00:00",
  "count": 15,
  "sources": [
   {
@@ -7,21 +7,21 @@
    "type": "ical",
    "ok": true,
    "count": 9,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 8.6
+   "secs": 10.3
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "name": "News: college fests in Andhra Pradesh",
@@ -35,7 +35,7 @@
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "Instagram (official business or creator accounts)",
@@ -278,8 +278,8 @@
    "district": "Guntur",
    "start": "2027-03-17",
    "end": "2027-03-20",
-   "url": "https://events.srmap.edu.in/event/international-conference-evolve-2027/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
+   "url": "https://www.srmap.edu.in/evolve-2027/#new_tab",
+   "src": "srmap.edu.in · SRM University-AP events calendar",
    "lat": 16.31,
    "lng": 80.44,
    "verified": true,
