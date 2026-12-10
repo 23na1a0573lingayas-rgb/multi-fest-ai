@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:58:45+00:00",
+ "generated_at": "2026-12-10T08:17:21+00:00",
  "count": 15,
  "sources": [
   {
@@ -7,28 +7,28 @@
    "type": "ical",
    "ok": true,
    "count": 9,
-   "secs": 2.6
+   "secs": 1.1
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 9.2
+   "secs": 8.6
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 1,
-   "secs": 1.7
+   "secs": 1.8
   },
   {
    "name": "News: college fests in Andhra Pradesh",
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
