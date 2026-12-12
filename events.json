@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-12T13:37:38+00:00",
- "count": 14,
+ "generated_at": "2026-12-12T19:29:48+00:00",
+ "count": 15,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
    "count": 9,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 41.6
+   "secs": 9.3
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
-   "count": 0,
-   "secs": 0.4
+   "count": 1,
+   "secs": 2.0
   },
   {
    "name": "News: college fests in Andhra Pradesh",
@@ -199,6 +199,23 @@
    "lng": 80.44,
    "verified": true,
    "src_name": "Official fest and TEDx pages"
+  },
+  {
+   "id": "97feb1a35fa0",
+   "cat": "tech",
+   "name": "Converge : National Level Hackathon & HR Leadership Forum 2027",
+   "type": "Technical event",
+   "college": "Evalentx",
+   "city": "Tirupati",
+   "district": "Tirupati",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "url": "https://www.knowafest.com/event/converge-national-level-hackathon-hr-leadership-forum",
+   "src": "knowafest.com · KnowAFest feed",
+   "lat": 13.63,
+   "lng": 79.42,
+   "verified": true,
+   "src_name": "KnowAFest feed"
   },
   {
    "id": "190bbf189455",
