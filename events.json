@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:55:29+00:00",
+ "generated_at": "2026-12-12T07:54:34+00:00",
  "count": 14,
  "sources": [
   {
@@ -7,21 +7,21 @@
    "type": "ical",
    "ok": true,
    "count": 9,
-   "secs": 1.3
+   "secs": 1.7
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 8.9
+   "secs": 8.3
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "News: college fests in Andhra Pradesh",
