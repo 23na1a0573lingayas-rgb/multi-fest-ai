@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-16T07:14:20+00:00",
- "count": 17,
+ "generated_at": "2026-12-16T13:11:15+00:00",
+ "count": 15,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
-   "count": 11,
-   "secs": 1.2
+   "count": 9,
+   "secs": 1.3
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 8.8
+   "secs": 8.7
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "name": "News: college fests in Andhra Pradesh",
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
@@ -58,40 +58,6 @@
    "start": "2026-12-14",
    "end": "2026-12-24",
    "url": "https://events.srmap.edu.in/event/acm-india-winter-school-2026/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
-   "lat": 16.31,
-   "lng": 80.44,
-   "verified": true,
-   "src_name": "SRM University-AP events calendar"
-  },
-  {
-   "id": "552d127534ca",
-   "cat": "tech",
-   "name": "Celebration of National Mathematics Day 2026",
-   "type": "Technical event",
-   "college": "SRM University-AP",
-   "city": "Amaravati",
-   "district": "Guntur",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://events.srmap.edu.in/event/celebration-of-national-mathematics-day-2026/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
-   "lat": 16.31,
-   "lng": 80.44,
-   "verified": true,
-   "src_name": "SRM University-AP events calendar"
-  },
-  {
-   "id": "325e7df0fa02",
-   "cat": "tech",
-   "name": "Demonetization and Child Health: Evidence from India",
-   "type": "Technical event",
-   "college": "SRM University-AP",
-   "city": "Amaravati",
-   "district": "Guntur",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://events.srmap.edu.in/event/demonetization-and-child-health-evidence-from-india/",
    "src": "events.srmap.edu.in · SRM University-AP events calendar",
    "lat": 16.31,
    "lng": 80.44,
