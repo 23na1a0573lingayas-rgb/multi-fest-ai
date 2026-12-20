@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:07:04+00:00",
+ "generated_at": "2026-12-20T13:01:39+00:00",
  "count": 13,
  "sources": [
   {
@@ -14,7 +14,7 @@
    "type": "jsonld_pages",
    "ok": true,
    "count": 5,
-   "secs": 9.2
+   "secs": 8.2
   },
   {
    "name": "KnowAFest feed",
@@ -26,16 +26,16 @@
   {
    "name": "News: college fests in Andhra Pradesh",
    "type": "news_rss",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "secs": 0.4
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
    "type": "news_rss",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "secs": 2.2
   },
   {
    "name": "Instagram (official business or creator accounts)",
