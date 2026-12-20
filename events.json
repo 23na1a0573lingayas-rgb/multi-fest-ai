@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T13:01:39+00:00",
- "count": 13,
+ "generated_at": "2026-12-20T18:58:41+00:00",
+ "count": 12,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
@@ -13,29 +13,29 @@
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
-   "count": 5,
-   "secs": 8.2
+   "count": 4,
+   "secs": 9.2
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "News: college fests in Andhra Pradesh",
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.4
+   "secs": 0.6
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 2.2
+   "secs": 0.3
   },
   {
    "name": "Instagram (official business or creator accounts)",
@@ -63,23 +63,6 @@
    "lng": 80.44,
    "verified": true,
    "src_name": "SRM University-AP events calendar"
-  },
-  {
-   "id": "a2ea80c00c4c",
-   "cat": "cultural",
-   "name": "SHORE fest",
-   "type": "Cultural fest",
-   "college": "GITAM",
-   "city": "Visakhapatnam",
-   "district": "Visakhapatnam",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "url": "https://shore.gitam.edu/",
-   "src": "shore.gitam.edu · Official fest and TEDx pages",
-   "lat": 17.69,
-   "lng": 83.22,
-   "verified": true,
-   "src_name": "Official fest and TEDx pages"
   },
   {
    "id": "9ee5c379493d",
