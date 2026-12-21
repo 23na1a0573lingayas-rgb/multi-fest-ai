@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21T07:39:09+00:00",
- "count": 12,
+ "generated_at": "2026-12-21T13:18:54+00:00",
+ "count": 11,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
-   "count": 8,
-   "secs": 1.3
+   "count": 7,
+   "secs": 1.1
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 8.8
+   "secs": 8.3
   },
   {
    "name": "KnowAFest feed",
@@ -58,23 +58,6 @@
    "start": "2026-12-14",
    "end": "2026-12-24",
    "url": "https://events.srmap.edu.in/event/acm-india-winter-school-2026/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
-   "lat": 16.31,
-   "lng": 80.44,
-   "verified": true,
-   "src_name": "SRM University-AP events calendar"
-  },
-  {
-   "id": "9ee5c379493d",
-   "cat": "tech",
-   "name": "User Training Session: E-Books Database — Confident Applied-AI for Anyone–Anywhere",
-   "type": "Technical event",
-   "college": "SRM University-AP",
-   "city": "Amaravati",
-   "district": "Guntur",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "url": "https://events.srmap.edu.in/event/user-training-session-e-books-database-confident-applied-ai-for-anyone-anywhere/",
    "src": "events.srmap.edu.in · SRM University-AP events calendar",
    "lat": 16.31,
    "lng": 80.44,
