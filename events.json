@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-24T13:14:27+00:00",
- "count": 11,
+ "generated_at": "2026-12-24T18:59:57+00:00",
+ "count": 10,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
-   "count": 7,
-   "secs": 1.4
+   "count": 6,
+   "secs": 1.2
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 8.9
+   "secs": 8.3
   },
   {
    "name": "KnowAFest feed",
@@ -28,7 +28,7 @@
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
@@ -47,23 +47,6 @@
   }
  ],
  "events": [
-  {
-   "id": "8e5ab67cac88",
-   "cat": "tech",
-   "name": "ACM India Winter School 2026",
-   "type": "Technical event",
-   "college": "SRM University-AP",
-   "city": "Amaravati",
-   "district": "Guntur",
-   "start": "2026-12-14",
-   "end": "2026-12-24",
-   "url": "https://events.srmap.edu.in/event/acm-india-winter-school-2026/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
-   "lat": 16.31,
-   "lng": 80.44,
-   "verified": true,
-   "src_name": "SRM University-AP events calendar"
-  },
   {
    "id": "aecb161c34a9",
    "cat": "tech",
