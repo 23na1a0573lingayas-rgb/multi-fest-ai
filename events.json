@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:12:00+00:00",
+ "generated_at": "2026-12-27T13:02:35+00:00",
  "count": 10,
  "sources": [
   {
@@ -7,14 +7,14 @@
    "type": "ical",
    "ok": true,
    "count": 6,
-   "secs": 1.5
+   "secs": 1.6
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 9.3
+   "secs": 9.1
   },
   {
    "name": "KnowAFest feed",
@@ -28,7 +28,7 @@
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
