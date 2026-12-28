@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T01:25:59+00:00",
- "count": 10,
+ "generated_at": "2026-12-28T07:43:01+00:00",
+ "count": 11,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "secs": 1.2
   },
   {
@@ -14,7 +14,7 @@
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 8.5
+   "secs": 9.1
   },
   {
    "name": "KnowAFest feed",
@@ -28,7 +28,7 @@
    "type": "news_rss",
    "ok": true,
    "count": 0,
-   "secs": 0.5
+   "secs": 2.2
   },
   {
    "name": "News: Vijayawada, Guntur and Visakhapatnam campuses",
@@ -58,6 +58,23 @@
    "start": "2026-12-27",
    "end": "2026-12-29",
    "url": "https://events.srmap.edu.in/event/uniting-interdisciplinary-trends-in-emerging-science-unites-2026/",
+   "src": "events.srmap.edu.in · SRM University-AP events calendar",
+   "lat": 16.31,
+   "lng": 80.44,
+   "verified": true,
+   "src_name": "SRM University-AP events calendar"
+  },
+  {
+   "id": "7b6f2fd2e38b",
+   "cat": "sports",
+   "name": "SRM AP to Host All India Inter-University Mallakhamb (Women) Championship 2026–27",
+   "type": "Sports event",
+   "college": "SRM University-AP",
+   "city": "Amaravati",
+   "district": "Guntur",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "url": "https://events.srmap.edu.in/event/srm-ap-to-host-all-india-inter-university-mallakhamb-women-championship-2026-27/",
    "src": "events.srmap.edu.in · SRM University-AP events calendar",
    "lat": 16.31,
    "lng": 80.44,
