@@ -1,27 +1,27 @@
 {
- "generated_at": "2027-01-01T07:28:09+00:00",
- "count": 10,
+ "generated_at": "2027-01-01T13:08:44+00:00",
+ "count": 9,
  "sources": [
   {
    "name": "SRM University-AP events calendar",
    "type": "ical",
    "ok": true,
-   "count": 6,
-   "secs": 1.2
+   "count": 5,
+   "secs": 1.1
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 8.4
+   "secs": 8.7
   },
   {
    "name": "KnowAFest feed",
    "type": "rss_pages",
    "ok": true,
    "count": 0,
-   "secs": 0.4
+   "secs": 0.7
   },
   {
    "name": "News: college fests in Andhra Pradesh",
@@ -47,23 +47,6 @@
   }
  ],
  "events": [
-  {
-   "id": "133c980ef4ac",
-   "cat": "tech",
-   "name": "Teaching Learning Center Organises 5 Day Training Programme on Teaching Learning Methods for Newly Joined Faculty",
-   "type": "Technical event",
-   "college": "SRM University-AP",
-   "city": "Amaravati",
-   "district": "Guntur",
-   "start": "2026-12-28",
-   "end": "2027-01-01",
-   "url": "https://events.srmap.edu.in/event/teaching-learning-center-organises-5-day-training-programme-on-teaching-learning-methods-for-newly-joined-faculty/",
-   "src": "events.srmap.edu.in · SRM University-AP events calendar",
-   "lat": 16.31,
-   "lng": 80.44,
-   "verified": true,
-   "src_name": "SRM University-AP events calendar"
-  },
   {
    "id": "316f8b558c99",
    "cat": "tech",
