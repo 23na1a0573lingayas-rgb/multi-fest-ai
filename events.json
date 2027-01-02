@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:59:43+00:00",
+ "generated_at": "2027-01-02T18:56:53+00:00",
  "count": 9,
  "sources": [
   {
@@ -7,14 +7,14 @@
    "type": "ical",
    "ok": true,
    "count": 5,
-   "secs": 1.4
+   "secs": 1.1
   },
   {
    "name": "Official fest and TEDx pages",
    "type": "jsonld_pages",
    "ok": true,
    "count": 4,
-   "secs": 9.3
+   "secs": 8.9
   },
   {
    "name": "KnowAFest feed",
